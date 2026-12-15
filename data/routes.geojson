@@ -21,7 +21,7 @@
       "properties": {
         "name": "一号门-三号门",
         "styleUrl": "#line-FBC02D-2348-nodesc",
-        "styleHash": "-757093c5",
+        "styleHash": "-fd57629",
         "styleMapHash": {
           "normal": "#line-FBC02D-2348-nodesc-normal",
           "highlight": "#line-FBC02D-2348-nodesc-highlight"
@@ -52,7 +52,7 @@
       "properties": {
         "name": "一号门-三号门（对面）",
         "styleUrl": "#line-FBC02D-2348-nodesc",
-        "styleHash": "-757093c5",
+        "styleHash": "-fd57629",
         "styleMapHash": {
           "normal": "#line-FBC02D-2348-nodesc-normal",
           "highlight": "#line-FBC02D-2348-nodesc-highlight"
@@ -103,7 +103,7 @@
       "properties": {
         "name": "一号门-七号门",
         "styleUrl": "#line-FBC02D-2348-nodesc",
-        "styleHash": "-757093c5",
+        "styleHash": "-fd57629",
         "styleMapHash": {
           "normal": "#line-FBC02D-2348-nodesc-normal",
           "highlight": "#line-FBC02D-2348-nodesc-highlight"
@@ -154,7 +154,7 @@
       "properties": {
         "name": "学苑大道X南科一路路口-深圳大学总医院拐角",
         "styleUrl": "#line-FBC02D-2540-nodesc",
-        "styleHash": "-3e881d51",
+        "styleHash": "2713004b",
         "styleMapHash": {
           "normal": "#line-FBC02D-2540-nodesc-normal",
           "highlight": "#line-FBC02D-2540-nodesc-highlight"
@@ -200,7 +200,7 @@
       "properties": {
         "name": "一号门对面-学院大道X塘岭路路口",
         "styleUrl": "#line-FBC02D-2348-nodesc",
-        "styleHash": "-757093c5",
+        "styleHash": "-fd57629",
         "styleMapHash": {
           "normal": "#line-FBC02D-2348-nodesc-normal",
           "highlight": "#line-FBC02D-2348-nodesc-highlight"
@@ -251,7 +251,7 @@
       "properties": {
         "name": "七号门-六号门",
         "styleUrl": "#line-FBC02D-3118-nodesc",
-        "styleHash": "-2931caa7",
+        "styleHash": "3c6952f5",
         "styleMapHash": {
           "normal": "#line-FBC02D-3118-nodesc-normal",
           "highlight": "#line-FBC02D-3118-nodesc-highlight"
@@ -1066,6 +1066,472 @@
         "stroke-width": 2.733,
         "名称": "",
         "名稱": "",
+        "type": "已勘测"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.999537,
+            22.592492,
+            0
+          ],
+          [
+            113.999237,
+            22.592314,
+            0
+          ],
+          [
+            113.998744,
+            22.592091,
+            0
+          ],
+          [
+            113.998314,
+            22.592031,
+            0
+          ],
+          [
+            113.995326,
+            22.59218,
+            0
+          ],
+          [
+            113.995187,
+            22.593507,
+            0
+          ],
+          [
+            113.995163,
+            22.594687,
+            0
+          ],
+          [
+            113.99526,
+            22.595707,
+            0
+          ],
+          [
+            113.995367,
+            22.596153,
+            0
+          ],
+          [
+            113.995592,
+            22.596391,
+            0
+          ],
+          [
+            113.99659,
+            22.596926,
+            0
+          ]
+        ]
+      },
+      "properties": {
+        "name": "一号门-六号门",
+        "styleUrl": "#line-0066FF-4000",
+        "styleHash": "-3dea2fdd",
+        "styleMapHash": {
+          "normal": "#line-0066FF-4000-normal",
+          "highlight": "#line-0066FF-4000-highlight"
+        },
+        "description": "督导批次: 第四次无障碍督导<br>参加人员: 薛昕瑶（有经验、橙光）、翁雅雯、陈睿诚<br>负责区域: 一号门-六号门<br>完成时间: 2026.11.29<br>发现无障碍可提升点数: 12<br>总勘察路程（米）: 1044<br>选择重走的原因: 第一次走的时候该路段在修路",
+        "stroke": "#fbc02d",
+        "stroke-opacity": 1,
+        "stroke-width": 4,
+        "type": "已勘测"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.989129,
+            22.59686,
+            0
+          ],
+          [
+            113.992241,
+            22.59588,
+            0
+          ],
+          [
+            113.991575,
+            22.59375,
+            0
+          ],
+          [
+            113.991704,
+            22.592512,
+            0
+          ]
+        ]
+      },
+      "properties": {
+        "name": "学苑大道X笃学路-科研环路X幽兰路（西侧）",
+        "styleUrl": "#line-0066FF-4000",
+        "styleHash": "-3dea2fdd",
+        "styleMapHash": {
+          "normal": "#line-0066FF-4000-normal",
+          "highlight": "#line-0066FF-4000-highlight"
+        },
+        "description": "督导批次: 第四次无障碍督导<br>参加人员: 刘思维（有经验 橙光）、魏馨慧（橙光）、张可馨、周黎洋<br>负责区域: 学苑大道X笃学路-科研环路X幽兰路（西侧）<br>完成时间: 2026.11.29<br>发现无障碍可提升点数: 19<br>总勘察路程（米）: 723<br>选择重走的原因: 路段有过维修",
+        "stroke": "#fbc02d",
+        "stroke-opacity": 1,
+        "stroke-width": 4,
+        "type": "已勘测"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.991908,
+            22.592453,
+            0
+          ],
+          [
+            113.991736,
+            22.593572,
+            0
+          ],
+          [
+            113.992466,
+            22.595959,
+            0
+          ],
+          [
+            113.989161,
+            22.597009,
+            0
+          ]
+        ]
+      },
+      "properties": {
+        "name": "学苑大道X笃学路-科研环路X幽兰路（东侧）",
+        "styleUrl": "#line-0066FF-4000",
+        "styleHash": "-3dea2fdd",
+        "styleMapHash": {
+          "normal": "#line-0066FF-4000-normal",
+          "highlight": "#line-0066FF-4000-highlight"
+        },
+        "description": "督导批次: 第四次无障碍督导<br>参加人员: 赵振奥（有经验）、廖邦尧、李璐、许家恺<br>负责区域: 学苑大道X笃学路-科研环路X幽兰路（东侧）<br>完成时间: 2026.11.29<br>发现无障碍可提升点数: 6<br>总勘察路程（米）: 761<br>选择重走的原因: 路段有过维修",
+        "stroke": "#fbc02d",
+        "stroke-opacity": 1,
+        "stroke-width": 4,
+        "type": "已勘测"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.992858,
+            22.591966,
+            0
+          ],
+          [
+            113.992869,
+            22.59152,
+            0
+          ],
+          [
+            113.993062,
+            22.591163,
+            0
+          ],
+          [
+            113.993266,
+            22.590668,
+            0
+          ],
+          [
+            113.993395,
+            22.589965,
+            0
+          ],
+          [
+            113.993406,
+            22.58938,
+            0
+          ],
+          [
+            113.993384,
+            22.588865,
+            0
+          ],
+          [
+            113.993416,
+            22.588182,
+            0
+          ],
+          [
+            113.993502,
+            22.587894,
+            0
+          ]
+        ]
+      },
+      "properties": {
+        "name": "学苑大道X塘岭路-塘岭路X留仙大道",
+        "styleUrl": "#line-0066FF-4000",
+        "styleHash": "-3dea2fdd",
+        "styleMapHash": {
+          "normal": "#line-0066FF-4000-normal",
+          "highlight": "#line-0066FF-4000-highlight"
+        },
+        "description": "督导批次: 第四次无障碍督导<br>参加人员: 朱媛（橙光）、刘祉成（橙光）、李凤<br>负责区域: 学苑大道X塘岭路-塘岭路X留仙大道<br>完成时间: 2026.11.29<br>发现无障碍可提升点数: 6<br>总勘察路程（米）: 464<br>选择重走的原因: 该路段无障碍可提升点数较多",
+        "stroke": "#fbc02d",
+        "stroke-opacity": 1,
+        "stroke-width": 4,
+        "type": "已勘测"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.995026,
+            22.592241,
+            0
+          ],
+          [
+            113.99494,
+            22.594737,
+            0
+          ],
+          [
+            113.995058,
+            22.596104,
+            0
+          ],
+          [
+            113.995391,
+            22.59653,
+            0
+          ],
+          [
+            113.996335,
+            22.597074,
+            0
+          ],
+          [
+            113.996625,
+            22.597669,
+            0
+          ],
+          [
+            113.99655,
+            22.598164,
+            0
+          ],
+          [
+            113.996324,
+            22.598501,
+            0
+          ],
+          [
+            113.995412,
+            22.599303,
+            0
+          ]
+        ]
+      },
+      "properties": {
+        "name": "学苑大道X南科一路-深圳大学惟新门",
+        "styleUrl": "#line-0066FF-4000",
+        "styleHash": "-3dea2fdd",
+        "styleMapHash": {
+          "normal": "#line-0066FF-4000-normal",
+          "highlight": "#line-0066FF-4000-highlight"
+        },
+        "description": "督导批次: 第四次无障碍督导<br>参加人员: 吴伟豪（有经验、橙光）、贺思齐、焦子翔<br>负责区域: 学苑大道X南科一路-深圳大学惟新门<br>完成时间: 2026.11.29<br>发现无障碍可提升点数: 13<br>总勘察路程（米）: 905",
+        "stroke": "#fbc02d",
+        "stroke-opacity": 1,
+        "stroke-width": 4,
+        "type": "已勘测"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.988993,
+            22.596939,
+            0
+          ],
+          [
+            113.988505,
+            22.595597,
+            0
+          ],
+          [
+            113.988425,
+            22.595315,
+            0
+          ],
+          [
+            113.988376,
+            22.594953,
+            0
+          ],
+          [
+            113.988409,
+            22.594567,
+            0
+          ],
+          [
+            113.988554,
+            22.59421,
+            0
+          ],
+          [
+            113.988768,
+            22.593854,
+            0
+          ],
+          [
+            113.989031,
+            22.593524,
+            0
+          ],
+          [
+            113.990048,
+            22.592573,
+            0
+          ]
+        ]
+      },
+      "properties": {
+        "name": "幽兰路X学苑大道-科研环路X幽兰路",
+        "styleUrl": "#line-0066FF-4000",
+        "styleHash": "-3dea2fdd",
+        "styleMapHash": {
+          "normal": "#line-0066FF-4000-normal",
+          "highlight": "#line-0066FF-4000-highlight"
+        },
+        "description": "督导批次: 第四次无障碍督导<br>参加人员: 侯一帆（橙光）、朱唐宋（橙光）、刘秉鑫、李昱娇<br>负责区域: 幽兰路X学苑大道-科研环路X幽兰路<br>完成时间: 2026.11.29<br>发现无障碍可提升点数: 5<br>总勘察路程（米）: 556<br>选择重走的原因: 该路段无障碍可提升点数较多",
+        "stroke": "#fbc02d",
+        "stroke-opacity": 1,
+        "stroke-width": 4,
+        "type": "已勘测"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.98723,
+            22.596514,
+            0
+          ],
+          [
+            113.986597,
+            22.596054,
+            0
+          ],
+          [
+            113.986383,
+            22.595861,
+            0
+          ],
+          [
+            113.985551,
+            22.595435,
+            0
+          ],
+          [
+            113.986292,
+            22.593672,
+            0
+          ],
+          [
+            113.987456,
+            22.590923,
+            0
+          ]
+        ]
+      },
+      "properties": {
+        "name": "幽兰路X学康路-学康路X学苑大道（西侧）",
+        "styleUrl": "#line-0066FF-4000",
+        "styleHash": "-3dea2fdd",
+        "styleMapHash": {
+          "normal": "#line-0066FF-4000-normal",
+          "highlight": "#line-0066FF-4000-highlight"
+        },
+        "description": "督导批次: 第四次无障碍督导<br>参加人员: 白颖珊（橙光）、韩芸姣、王一一、谢伟浪<br>负责区域: 幽兰路X学康路-学康路X学苑大道（西侧）<br>完成时间: 2026.11.29<br>发现无障碍可提升点数: 21<br>总勘察路程（米）: 750",
+        "stroke": "#fbc02d",
+        "stroke-opacity": 1,
+        "stroke-width": 4,
+        "type": "已勘测"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.98735,
+            22.596372,
+            0
+          ],
+          [
+            113.986725,
+            22.595918,
+            0
+          ],
+          [
+            113.986498,
+            22.595715,
+            0
+          ],
+          [
+            113.985734,
+            22.595373,
+            0
+          ],
+          [
+            113.986473,
+            22.593738,
+            0
+          ],
+          [
+            113.987637,
+            22.590989,
+            0
+          ]
+        ]
+      },
+      "properties": {
+        "name": "幽兰路X学康路-学康路X学苑大道（东侧）",
+        "styleUrl": "#line-0066FF-4000",
+        "styleHash": "-3dea2fdd",
+        "styleMapHash": {
+          "normal": "#line-0066FF-4000-normal",
+          "highlight": "#line-0066FF-4000-highlight"
+        },
+        "description": "督导批次: 第四次无障碍督导<br>参加人员: 吴泽霖（橙光）、吴海彬、李宇哲<br>负责区域: 幽兰路X学康路-学康路X学苑大道（东侧）<br>完成时间: 2026.11.29<br>发现无障碍可提升点数: 10<br>总勘察路程（米）: 750",
+        "stroke": "#fbc02d",
+        "stroke-opacity": 1,
+        "stroke-width": 4,
         "type": "已勘测"
       }
     }
