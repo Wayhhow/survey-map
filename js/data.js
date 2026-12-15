@@ -35,6 +35,13 @@ class DataManager {
          * @type {Array}
          */
         this.allRouteDetails = [];
+
+        /**
+         * 路线历次勘测记录
+         * { 路线名称: [{ batch, date, spots }, ...] }
+         * @type {Object}
+         */
+        this.routeHistoryData = {};
         
         /**
          * 统计数据
@@ -128,6 +135,60 @@ class DataManager {
                 error: (err) => {
                     console.error('路线详情 CSV 加载失败:', err);
                     // 不阻断页面加载
+                    resolve();
+                }
+            });
+        });
+    }
+
+    /**
+     * 加载路线历次勘测记录 (CSV)
+     * @returns {Promise<void>}
+     */
+    async loadRouteHistory() {
+        const cacheKey = 'routeHistory';
+
+        if (this.dataCache.has(cacheKey)) {
+            this.routeHistoryData = this.dataCache.get(cacheKey);
+            console.log('从缓存加载路线历史记录');
+            return;
+        }
+
+        return new Promise((resolve) => {
+            if (typeof Papa === 'undefined') {
+                console.warn('PapaParse is not loaded. Route history will not be available.');
+                resolve();
+                return;
+            }
+
+            Papa.parse('data/route_survey_history.csv', {
+                download: true,
+                header: true,
+                skipEmptyLines: true,
+                complete: (results) => {
+                    try {
+                        const history = {};
+                        (results.data || []).forEach(row => {
+                            const name = row['名称'] || row['name'] || row['Name'];
+                            if (!name) return;
+                            if (!history[name]) history[name] = [];
+                            history[name].push({
+                                batch: row['督导批次'] || '',
+                                date: row['勘测日期'] || '',
+                                spots: row['无障碍不规范点'] || ''
+                            });
+                        });
+                        this.routeHistoryData = history;
+                        this.dataCache.set(cacheKey, history);
+                        console.log('路线历史 CSV 加载成功:', history);
+                    } catch (error) {
+                        console.error('处理路线历史数据时出错:', error);
+                    } finally {
+                        resolve();
+                    }
+                },
+                error: (err) => {
+                    console.error('路线历史 CSV 加载失败:', err);
                     resolve();
                 }
             });
@@ -564,6 +625,7 @@ class DataManager {
     async init() {
         await this.loadTypesConfig();
         await this.loadRouteDetails();
+        await this.loadRouteHistory();
         await this.loadRoutesData();
         await this.loadAccessibilityTypes();
         await this.loadAccessibilityData();

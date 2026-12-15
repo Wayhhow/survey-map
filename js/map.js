@@ -126,6 +126,18 @@ class MapManager {
             }
         }
 
+        // 显示同一路线的历次勘测记录（例如第四次重走）
+        const routeHistory = window.dataManager.routeHistoryData && window.dataManager.routeHistoryData[routeName];
+        if (routeHistory && routeHistory.length > 1) {
+            popupContent += `<div class="route-history">`;
+            popupContent += `<p class="route-history-title">历次勘测记录:</p><ul>`;
+            routeHistory.forEach(item => {
+                const batch = item.batch ? `（${item.batch}）` : '';
+                popupContent += `<li>${item.date}${batch}：${item.spots || '—'}</li>`;
+            });
+            popupContent += `</ul></div>`;
+        }
+
         popupContent += '</div>';
 
         // 绑定 popup

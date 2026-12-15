@@ -421,6 +421,30 @@ body {
     padding-left: 2px;
 }
 
+.route-history {
+    margin-top: var(--spacing-sm);
+    padding-top: var(--spacing-sm);
+    border-top: 1px dashed var(--color-border);
+}
+
+.route-history-title {
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-primary) !important;
+    margin-bottom: 2px !important;
+}
+
+.route-history ul {
+    margin: 0;
+    padding-left: 18px;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+    line-height: var(--line-height-relaxed);
+}
+
+.route-history li {
+    margin: 2px 0;
+}
+
 .leaflet-popup-close-button {
     color: var(--color-text-tertiary) !important;
     font-size: var(--font-size-xl) !important;
